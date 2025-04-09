@@ -1,4 +1,6 @@
 ## Bundle Stashable Utilities
+Shears, brushes, spyglasses, and flint and steel all can be stashed in bundles with other items. For maximum item purposes, they are treated as stackables of 16, so each contribute 1/16 (4/64) towards the bundle's limit.
+
 ## Chiseled Bookshelf Enchanting Level Increase
 Chiseled bookshelves with books in them count towards the total level of the enchanting table they surround. This is calculated by adding the percentage (represented by a decimal) of each bookshelf filled to the total enchanting power. So, a bookshelf filled with two books and another filled with four count as one bookshelf total.
 
@@ -21,6 +23,8 @@ Copper can be quickly oxidised by placing a lightning rod on top of a gold block
 Note that on hard difficulty, fully oxidised copper blocks will be destroyed if randomly selected.
 
 ## Free Anvil Repair / Rename
+Items repaired in an anvil no longer cost experience to repair or rename.
+
 ## Mace Sweep Attack
 ### Density Mace Sweep
 ## Modify Mending Loottables
@@ -34,3 +38,4 @@ Mending trades no longer show up on normal and hard modes for librarians. This i
 Mending trades are completely untouched on easy difficulty.
 
 ## Torchflower Luminance
+The torchflower now emits a light level of 9, between a redstone torch and a regular torch.

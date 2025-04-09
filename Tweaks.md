@@ -1,11 +1,25 @@
 ## Bundle Stashable Utilities
 ## Chiseled Bookshelf Enchanting Level Increase
+Chiseled bookshelves with books in them count towards the total level of the enchanting table they surround. This is calculated by adding the percentage (represented by a decimal) of each bookshelf filled to the total enchanting power. So, a bookshelf filled with two books and another filled with four count as one bookshelf total.
+
+**NOTE**: Due to technical limitations, chiseled bookshelves do NOT emit enchanting table runes, *even when increasing enchanting power*. See [this issue](https://github.com/AnAngryRaven/ravens-gameplay-enhancements/issues/3) for more information and discussion.
+
+### Enchanting Table Influencing
+Enchanted books within bookshelves around an enchanting table influence what enchantments appear in the table. The level of a book is equivalent to the number of first level books, so Unbreaking III counts as three Unbreaking I books, one Sharpness V book as five Sharpness I books, and so on.
+
+Enchantments are randomly selected according to the same process as vanilla. They are calculated by the following formula, where `n` is the total number of books, and a limit of 10:
+
+`5 * lg(n) + 0.2`
+
+Do note that normal enchanting table rules still apply; That is to say, treasure books (i.e. mending, swift sneak, etc) will *never* appear, and incompatible enchantments (sharpness on a helmet) are still not possible.
+
+As a (not strictly wiki-like) quality of life suggestion, I would suggest a mod like Chiseled Bookshelf Inspector ([GitHub](https://github.com/lukasabbe/bookshelf-inspector), [Modrinth](https://modrinth.com/mod/bookshelf-inspector)) just to make life easier.
+
 ## Electrolytic Copper Corrosion
 Copper can be quickly oxidised by placing a lightning rod on top of a gold block, and surrounding the gold block with unwaxed, unoxidised copper blocks. When lightning strikes the lightning rod, the copper blocks will oxidise at random. Each copper block has roughly a 40% chance of oxidising.
 
 Note that on hard difficulty, fully oxidised copper blocks will be destroyed if randomly selected.
 
-## Enchanting Table Influencing
 ## Free Anvil Repair / Rename
 ## Mace Sweep Attack
 ### Density Mace Sweep

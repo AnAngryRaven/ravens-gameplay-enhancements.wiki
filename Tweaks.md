@@ -1,5 +1,7 @@
 ## Bundle Stashable Utilities
-Shears, brushes, spyglasses, and flint and steel all can be stashed in bundles with other items. For maximum item purposes, they are treated as stackables of 16, so each contribute 1/16 (4/64) towards the bundle's limit.
+Shears, brushes, spyglasses, flint and steel, and all potion types can all can be stashed in bundles with other items. For maximum item purposes, they are treated as stackables of 16, so each contribute 1/16 (4/64) towards the bundle's limit.
+
+Note that more items can be added by creating a datapack with the `rge` namespace, and adding items to the `utilities` item tag.
 
 ## Chiseled Bookshelf Enchanting Level Increase
 Chiseled bookshelves with books in them count towards the total level of the enchanting table they surround. This is calculated by adding the percentage (represented by a decimal) of each bookshelf filled to the total enchanting power. So, a bookshelf filled with two books and another filled with four count as one bookshelf total.

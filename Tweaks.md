@@ -39,5 +39,12 @@ Mending trades no longer show up on normal and hard modes for librarians. This i
 
 Mending trades are completely untouched on easy difficulty.
 
+## Saturation Overfill
+Any nutrition from a food item that would otherwise be discarded due to a full hunger bar is instead allocated towards saturation.
+
+For example:
+
+If you eat a steak (nutrition value of 8) at 19 hunger (half a hunger icon missing), ordinarily this would mean that you use 1 nutrition to fill up the hunger bar, and the 7 other nutrition is unused. The steak's 12.8 saturation would then fill up your saturation bar. With this feature, the remaining 7 unused nutrition would *also* go towards your saturation, meaning the total saturation you get in this specific scenario would be 19.8.
+
 ## Torchflower Luminance
 The torchflower now emits a light level of 9, between a redstone torch and a regular torch.
